@@ -41,3 +41,45 @@ switch(true){
     console.log('crítico! veículo requer manutenção!')
     break;
 }
+
+
+
+let nome = prompt("Digite o nome do correntista:")
+let tipoConta = parseInt(prompt("Tipo da sua conta:1 - Corrente | 2 - Poupança | 3 - Salário"));
+let operação = parseInt(prompt("Tipo de operação:1 - Saque | 2 - Depósito | 3 - Consultar Saldo "));
+let saldo = parseFloat(prompt("Esse é o seu saldo"));
+let valor = parseFloat(prompt("Esse é o valor"));
+let limite
+let operação
+switch (Tipo de conta){
+    case 1:
+    limite=3000;
+    break;
+    case 2:
+    limite=1500;
+    break;
+    case3:
+    limite=2000;
+    break;
+    default:
+    console.log("Tipo de conta Inválido!")
+}
+switch (Operação){
+    case 1:
+    operação=Saque;
+    break;
+    case 2:
+    operação=Depósito;
+    break;
+    case 3:
+    operação=Consultar Saldo;
+    break;
+    default:
+    console.log("Operação Inválida!")
+    console.log("Correntista:" + nome)
+    console.log("Operação:" + operação)
+}
+switch(true)
+
+
+
